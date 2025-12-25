@@ -1,0 +1,32 @@
+
+---
+
+# 📸 3️⃣ How to Take Screenshots (Linux Server)
+
+Since Linux server is **headless**, we take screenshots from:
+
+### ✔ Your Laptop (Recommended)
+This is **correct practice**.
+
+---
+
+## 🔹 Screenshot Types You Need
+
+| Screenshot | How |
+|-----------|----|
+| Firewall status | Terminal screenshot |
+| Nginx running | Browser screenshot |
+| Disk mounted | `lsblk`, `df -h` output |
+| Service status | `systemctl status nginx` |
+
+---
+
+## 🖥️ How to Take Screenshots (Windows)
+
+- **Terminal**:  
+  `Win + Shift + S` → Select terminal window
+
+- **Browser (Nginx page)**:  
+  `Win + Shift + S`
+
+Save images as:
